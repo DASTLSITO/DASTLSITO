@@ -10,7 +10,7 @@ Most of my personal development time goes into **SAT-NOW**, my startup, where I'
 
 It's not ready for the public eye yet. Wait for it...
 
-Portfolio: still doesn't exist. Working on it (allegedly).
+Portfolio: https://dastlsito.github.io/Portfolio/
 
 ---
 
@@ -156,7 +156,7 @@ Favorite language   C#
 Favorite territory  Back-end
 OS                  Debian 13
 Current obsession   SAT-NOW
-Portfolio           TODO (eventually™)
+Portfolio           https://dastlsito.github.io/Portfolio/)
 ```
 
 I enjoy building software that goes beyond *"it works"* — systems with clear boundaries, maintainable architecture, sensible abstractions, and code that hopefully won't make me hate myself six months later.
